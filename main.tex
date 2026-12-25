@@ -1,7 +1,7 @@
-\documentclass{css2027}
+\documentclass{css-winss}
 
 % タイトル（必須）
-\title{カーリング科学シンポジウム 2027 予稿テンプレート}
+\title{カーリング科学・冬季スポーツ科学シンポジウム 2027\\予稿テンプレート}
 
 % サブタイトル（不要な場合はコメントアウトまたは空にしてください）
 \subtitle{LaTeX 版執筆要領}
@@ -12,7 +12,7 @@
 % 所属（改行は \\ で区切ってください）
 \affiliation{%
     1) 信州大学繊維学部\\
-    2) カーリング科学研究所
+    2) 冬季スポーツ科学研究所
 }
 
 \begin{document}
@@ -21,7 +21,7 @@
 
 \section{はじめに}
 
-本稿は，カーリング科学シンポジウム 2027 の発表原稿を作成するための LaTeX テンプレート兼執筆要領である．本テンプレートは LuaLaTeX および upLaTeX の両方でコンパイルできるように構成されている．
+本稿は，カーリング科学シンポジウム（CSS）および冬季スポーツ科学シンポジウム（WinSS）2027 の発表原稿を作成するための共通 LaTeX テンプレート兼執筆要領である．本テンプレートは upLaTeX（既定）および LuaLaTeX の両方でコンパイルできるように構成されている．
 
 提出する発表原稿の仕様は次のとおりである．
 
@@ -41,14 +41,14 @@
 
 \subsection{見出しと数式}
 
-見出しは \texttt{\textbackslash section}，\texttt{\textbackslash subsection}，\texttt{\textbackslash subsubsection} を用いて左揃えゴシック体で組まれる．数式は \texttt{amsmath}・\texttt{mathtools}・\texttt{siunitx} を利用でき，たとえばストーンの減速運動は \Eq{eq:motion} のように記述できる．
+見出しは \texttt{\textbackslash section}，\texttt{\textbackslash subsection}，\texttt{\textbackslash subsubsection} を用いて左揃えゴシック体で組まれる．数式は \texttt{amsmath}・\texttt{mathtools}・\texttt{siunitx} を利用でき，たとえば氷上を滑走する物体の減速運動は \Eq{eq:motion} のように記述できる．
 
 \begin{equation}
     m \frac{dv}{dt} = -\mu(v) m g
     \label{eq:motion}
 \end{equation}
 
-ここで，$m$ はストーン質量（約 \SI{19.96}{kg}），$v$ は並進速度，$\mu(v)$ は氷面との動摩擦係数，$g$ は重力加速度である．
+ここで，$m$ は質量（カーリングストーンの場合は約 \SI{19.96}{kg}），$v$ は並進速度，$\mu(v)$ は氷面との動摩擦係数，$g$ は重力加速度である．
 
 \section{図表および参考文献}
 
@@ -82,7 +82,7 @@
 
 \subsection{参考文献の引用}
 
-参考文献は \texttt{biblatex}（\texttt{biber}）で管理しており，\texttt{references.bib} に書誌情報を記述して \texttt{\textbackslash cite} コマンドで引用する\cite{ref:jensen2004curling,ref:ito2020digitalcurling}．本文末尾に \texttt{\textbackslash printbibliography[title=参考文献]} を置くことで引用順に一覧が出力される．
+参考文献は \texttt{biblatex}（\texttt{biber}）で管理しており，\texttt{references.bib} に書誌情報を記述して \texttt{\textbackslash cite} コマンドで引用する\cite{ref:jensen2004curling,ref:sample2026winter}．本文末尾に \texttt{\textbackslash printbibliography[title=参考文献]} を置くことで引用順に一覧が出力される．
 
 \section{コンパイル方法}
 

@@ -1,12 +1,12 @@
-# カーリング科学シンポジウム 2027 予稿テンプレート（LaTeX）
+# カーリング科学・冬季スポーツ科学シンポジウム 2027 予稿テンプレート（LaTeX）
 
-カーリング科学シンポジウム 2027 の発表原稿（PDF 提出、1〜4 ページ）を作成するための LaTeX テンプレートです。upLaTeX（既定）と LuaLaTeX の両方に対応しています。
+カーリング科学シンポジウム（CSS）および冬季スポーツ科学シンポジウム（WinSS）2027 の発表原稿（PDF 提出、1〜4 ページ）を作成するための共通 LaTeX テンプレートです。upLaTeX（既定）と LuaLaTeX の両方に対応しています。
 
 `being24/latex-template-ja` の `resume.cls` をベースに、1〜4 ページの予稿向けに単一ファイル構成（`subfiles` 不使用）へ簡素化しました。
 
 ## 同梱ファイル
 
-- `css2027.cls`: クラスファイル（A4・2段組・余白上下 20 mm / 左右 18 mm・段間 8 mm・本文 10 pt・右上ヘッダ）
+- `css-winss.cls`: クラスファイル（A4・2段組・余白上下 20 mm / 左右 18 mm・段間 8 mm・本文 10 pt・右上ヘッダ `CSS / WinSS 2027`）
 - `main.tex`: テンプレート本体兼執筆要領サンプル
 - `bibliography.bbx` / `references.bib`: 参考文献スタイルおよびサンプル書誌ファイル（`biblatex` + `biber`）
 - `.latexmkrc`: `latexmk` 設定（既定は upLaTeX、LuaLaTeX 切替可）

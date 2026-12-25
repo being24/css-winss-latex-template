@@ -22,21 +22,21 @@ jobs:
       - name: Build with LuaLaTeX
         run: |
           latexmk -lualatex main.tex
-          cp main.pdf CSS2027_sample_lualatex.pdf
+          cp main.pdf CSS_WinSS_2027_sample_lualatex.pdf
           latexmk -C main.tex
 
       - name: Build with upLaTeX (default)
         run: |
           latexmk main.tex
-          cp main.pdf CSS2027_sample.pdf
+          cp main.pdf CSS_WinSS_2027_sample.pdf
 
       - name: Upload built PDFs
         uses: actions/upload-artifact@v4
         with:
-          name: css2027-sample-pdfs
+          name: css-winss-2027-sample-pdfs
           path: |
-            CSS2027_sample.pdf
-            CSS2027_sample_lualatex.pdf
+            CSS_WinSS_2027_sample.pdf
+            CSS_WinSS_2027_sample_lualatex.pdf
 
   package-and-release:
     permissions:
@@ -50,23 +50,23 @@ jobs:
       - name: Download built PDFs
         uses: actions/download-artifact@v4
         with:
-          name: css2027-sample-pdfs
+          name: css-winss-2027-sample-pdfs
 
       - name: Package distribution zip
         run: |
-          zip -r CSS2027_latex_template.zip \
-            css2027.cls main.tex bibliography.bbx references.bib \
+          zip -r CSS_WinSS_2027_latex_template.zip \
+            css-winss.cls main.tex bibliography.bbx references.bib \
             .latexmkrc .devcontainer/devcontainer.json \
             figures/dummy.pdf README.md LICENSE
 
       - name: Upload distribution artifact
         uses: actions/upload-artifact@v4
         with:
-          name: css2027-latex-template
+          name: css-winss-2027-latex-template
           path: |
-            CSS2027_sample.pdf
-            CSS2027_sample_lualatex.pdf
-            CSS2027_latex_template.zip
+            CSS_WinSS_2027_sample.pdf
+            CSS_WinSS_2027_sample_lualatex.pdf
+            CSS_WinSS_2027_latex_template.zip
 
       - name: Create release
         if: startsWith(github.ref, 'refs/tags/')
@@ -75,6 +75,6 @@ jobs:
         run: |
           VERSION="${GITHUB_REF_NAME}"
           gh release create "${VERSION}" \
-            --title "CSS 2027 LaTeX テンプレート ${VERSION}" \
-            --notes "カーリング科学シンポジウム 2027 の LaTeX 予稿テンプレート（ZIP）と見本 PDF です。" \
-            CSS2027_latex_template.zip CSS2027_sample.pdf
+            --title "CSS / WinSS 2027 LaTeX テンプレート ${VERSION}" \
+            --notes "カーリング科学シンポジウム（CSS）・冬季スポーツ科学シンポジウム（WinSS）2027 共通の LaTeX 予稿テンプレート（ZIP）と見本 PDF です。" \
+            CSS_WinSS_2027_latex_template.zip CSS_WinSS_2027_sample.pdf

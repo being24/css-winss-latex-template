@@ -1,5 +1,5 @@
 {
-  "name": "CSS 2027 LaTeX",
+  "name": "CSS / WinSS LaTeX",
   "image": "ghcr.io/being24/latex-docker:latest",
   "customizations": {
     "vscode": {

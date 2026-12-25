@@ -21,8 +21,8 @@ else
 	LATEXMK_CMD=latexmk
 endif
 
-DIST_ZIP=CSS2027_latex_template.zip
-DIST_FILES=css2027.cls main.tex bibliography.bbx references.bib .latexmkrc .devcontainer/devcontainer.json figures/dummy.pdf README.md LICENSE
+DIST_ZIP=CSS_WinSS_2027_latex_template.zip
+DIST_FILES=css-winss.cls main.tex bibliography.bbx references.bib .latexmkrc .devcontainer/devcontainer.json figures/dummy.pdf README.md LICENSE
 
 .DEFAULT_GOAL := pdf
 

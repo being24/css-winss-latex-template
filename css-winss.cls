@@ -1,4 +1,4 @@
-\ProvidesClass{css2027}[2026/12/11 Curling Science Symposium 2027]
+\ProvidesClass{css-winss}[2026/12/25 CSS / WinSS Proceedings]
 
 % (u)pLaTeX非互換パッケージに対して互換させるパッチを読み込む
 \RequirePackage{plautopatch}
@@ -58,7 +58,7 @@
         \RequirePackage[dvipdfmx]{graphicx}
         \RequirePackage[dvipdfmx, unicode, hidelinks, pdfusetitle]{hyperref}
     \else
-        \ClassError{css2027}{This class file is for LuaLaTeX or upLaTeX only.}{Use LuaLaTeX or upLaTeX to compile this document.}
+        \ClassError{css-winss}{This class file is for LuaLaTeX or upLaTeX only.}{Use LuaLaTeX or upLaTeX to compile this document.}
     \fi
 \fi
 
@@ -76,21 +76,21 @@
 \addbibresource{references.bib}
 
 % ヘッダ（右上のみ・ページ番号なし。plainも統一して1ページ目にも適用）
-\NewPageStyle{css2027}{
+\NewPageStyle{csswinss}{
     running_head_position=top-right,
-    odd_running_head={カーリング科学シンポジウム 2027},
-    even_running_head={カーリング科学シンポジウム 2027},
+    odd_running_head={CSS / WinSS 2027},
+    even_running_head={CSS / WinSS 2027},
     running_head_font={\small},
     nombre={}
 }
 \ModifyPageStyle{plain}{
     running_head_position=top-right,
-    odd_running_head={カーリング科学シンポジウム 2027},
-    even_running_head={カーリング科学シンポジウム 2027},
+    odd_running_head={CSS / WinSS 2027},
+    even_running_head={CSS / WinSS 2027},
     running_head_font={\small},
     nombre={}
 }
-\pagestyle{css2027}
+\pagestyle{csswinss}
 
 % 図表の余白とキャプション設定
 \setlength{\intextsep}{6pt}
@@ -151,7 +151,7 @@
 
 % タイトル部（1段組全幅・中央揃え）
 \renewcommand{\@maketitle}{%
-    \thispagestyle{css2027}%
+    \thispagestyle{csswinss}%
     \begin{center}%
         {\fontsize{14pt}{19pt}\selectfont\sffamily\bfseries \@title\par}%
         \ifx\@subtitle\@empty\else
